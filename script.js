@@ -1,5 +1,5 @@
 // Ссылка для скачивания (ЗАМЕНИТЕ НА СВОЮ!)
-const DOWNLOAD_URL = "https://github.com/YOUR_USERNAME/spring-launcher/releases/download/v3.2.1/SpringLauncher_Setup.exe";
+const DOWNLOAD_URL = "https://github.com/Proshkaversus/exe/raw/refs/heads/main/SpringLauncher-2.0.1-x64.exe";
 
 document.addEventListener('DOMContentLoaded', function() {
     const downloadBtn = document.getElementById('downloadBtn');
@@ -86,4 +86,5 @@ document.addEventListener('DOMContentLoaded', function() {
             el.style.transform = 'translateY(0)';
         }, 100 * index);
     });
+
 });
